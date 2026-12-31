@@ -1,1 +1,1632 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>XE.STORE — Official XE.STORE Software &amp; Digital Products Marketplace</title>
+<link rel="stylesheet" href="css/style.css">
+<!-- Google Fonts: Orbitron & Rajdhani -->
+<link href="https://fonts.googleapis.com/" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&amp;family=Rajdhani:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- FontAwesome Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+
+
+
+
+</head>
+<body>
+<!-- Hidden Tab Controllers -->
+<input checked="" class="sr-only" id="tab-home" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-features" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-explore" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-collections" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-license" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-dashboard" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-details" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-dev" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-downloads" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-premium" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-news" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-help" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-compare" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-verifier" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="tab-admin" name="main-nav-tab" type="radio"/>
+<input class="sr-only" id="theme-toggle" type="checkbox"/>
+<input id="cart-drawer-toggle" type="checkbox"/>
+<input class="sr-only" id="mobile-menu-toggle" type="checkbox"/>
+<!-- PURE CSS WISHLIST & LICENSES DRAWER MODAL -->
+<label class="cart-drawer-backdrop" for="cart-drawer-toggle"></label>
+<aside class="cart-drawer">
+<div>
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+<h3 style="font-size:1.15rem;"><i class="fa-solid fa-bookmark" style="color:var(--accent-primary);"></i> Saved Wishlist &amp; Cart</h3>
+<label for="cart-drawer-toggle" style="cursor:pointer; font-size:1.2rem; color:var(--text-muted);">×</label>
+</div>
+<div style="display:flex; flex-direction:column; gap:1rem;">
+<div class="device-item">
+<div>
+<strong>XE.STORE CodeStudio Pro</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">Commercial 1-Year License</div>
+</div>
+<div style="font-weight:700; color:var(--accent-primary);">$49.00</div>
+</div>
+<div class="device-item">
+<div>
+<strong>CyberShield Security Ultra</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">OS Defense Node</div>
+</div>
+<div style="font-weight:700; color:#10B981;">FREE</div>
+</div>
+</div>
+</div>
+<div style="border-top:1px solid var(--border-color); padding-top:1.25rem;">
+<div style="display:flex; justify-content:space-between; margin-bottom:1rem; font-weight:700;">
+<span>Total Estimated:</span>
+<span style="font-size:1.2rem; color:var(--text-primary);">$49.00</span>
+</div>
+<button class="btn-primary" style="width:100%; padding:0.75rem;"><i class="fa-solid fa-bolt"></i> Instant Checkout &amp; Claim Keys</button>
+</div>
+</aside>
+<!-- PURE CSS MOBILE NAVIGATION MENU BAR DRAWER -->
+<div class="mobile-nav-overlay">
+<div class="mobile-nav-content">
+<div class="mobile-nav-header">
+<div class="brand-logo-group">
+<img alt="XE.STORE Logo" class="brand-logo" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/8BdBDeGZGHa4maeZ-M347Y?authuser=0"/>
+<span class="brand-subtext">XE.STORE</span>
+</div>
+<label class="mobile-nav-close" for="mobile-menu-toggle" title="Close Menu"><i class="fa-solid fa-xmark"></i></label>
+</div>
+<div class="mobile-search-wrapper">
+<div class="header-search mobile-search">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input placeholder="Search software..." type="text"/>
+</div>
+</div>
+<div class="mobile-nav-links">
+<div class="mobile-nav-section-title">Navigation Menu</div>
+<label class="mobile-nav-item" for="tab-home"><i class="fa-solid fa-house"></i> Home</label>
+<label class="mobile-nav-item" for="tab-features"><i class="fa-solid fa-bolt"></i> Features</label>
+<label class="mobile-nav-item" for="tab-explore"><i class="fa-solid fa-compass"></i> Explore Software</label>
+<label class="mobile-nav-item" for="tab-collections"><i class="fa-solid fa-cubes"></i> Collections <span class="badge-pill">NEW</span></label>
+<label class="mobile-nav-item" for="tab-dev"><i class="fa-solid fa-code"></i> Developers</label>
+<div class="mobile-nav-section-title">Account &amp; User</div>
+<label class="mobile-nav-item" for="tab-dashboard"><i class="fa-solid fa-chart-line"></i> User Dashboard</label>
+<label class="mobile-nav-item" for="tab-license"><i class="fa-solid fa-key"></i> XE License Manager</label>
+<label class="mobile-nav-item" for="tab-downloads"><i class="fa-solid fa-download"></i> My Downloads</label>
+<label class="mobile-nav-item" for="tab-premium"><i class="fa-solid fa-crown"></i> Subscriptions</label>
+<div class="mobile-nav-section-title">More Options</div>
+<label class="mobile-nav-item" for="tab-news"><i class="fa-solid fa-newspaper"></i> News &amp; Blog</label>
+<label class="mobile-nav-item" for="tab-compare"><i class="fa-solid fa-code-compare"></i> Software Matrix</label>
+<label class="mobile-nav-item" for="tab-verifier"><i class="fa-solid fa-fingerprint"></i> SHA Auditor</label>
+<label class="mobile-nav-item" for="tab-help"><i class="fa-solid fa-circle-question"></i> Help Center</label>
+<label class="mobile-nav-item" for="tab-admin"><i class="fa-solid fa-shield-halved"></i> Admin Portal</label>
+</div>
+<div class="mobile-nav-actions">
+<div aria-label="Account actions" class="mobile-account-control">
+<i aria-hidden="true" class="fa-solid fa-circle-user"></i>
+<div class="auth-combined-links">
+<button class="auth-btn-login" type="button">Login</button>
+<span aria-hidden="true">|</span>
+<button class="auth-btn-register" type="button">Sign Up</button>
+</div>
+</div>
+<label class="mobile-theme-toggle" for="theme-toggle" title="Switch light or dark appearance">
+<i aria-hidden="true" class="fa-solid fa-circle-half-stroke"></i> <span>Switch Light / Dark Theme</span>
+</label>
+</div>
+</div>
+<label class="mobile-nav-backdrop" for="mobile-menu-toggle"></label>
+</div>
+<!-- WEBSITE HEADER WITH MENU BAR ON RIGHT & LOGO SUBTEXT -->
+<header class="site-header">
+<div class="header-container">
+<!-- Brand Logo with "XE.STORE" below logo image -->
+<label class="brand-wrap" for="tab-home">
+<div class="brand-logo-group">
+<img alt="XE.STORE Logo" class="brand-logo" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/8BdBDeGZGHa4maeZ-M347Y?authuser=0"/>
+<span class="brand-subtext">XE.STORE</span>
+</div>
+</label>
+<!-- Right Side Header Wrapper (Menu Bar + Actions on Right Side) -->
+<div class="header-right-wrap">
+<!-- Center/Right Navigation Menu Bar -->
+<nav aria-label="Main Navigation" class="header-menu-bar">
+<ul class="nav-tabs-wrapper">
+<!-- Home -->
+<li><label class="nav-tab-btn nav-tab-home" for="tab-home"><i class="fa-solid fa-house"></i> Home</label></li>
+<!-- Features -->
+<li><label class="nav-tab-btn nav-tab-features" for="tab-features"><i class="fa-solid fa-bolt"></i> Features</label></li>
+<!-- Explore Software -->
+<li><label class="nav-tab-btn nav-tab-explore" for="tab-explore"><i class="fa-solid fa-compass"></i> Explore</label></li>
+<!-- Categories Mega Menu Dropdown -->
+<li class="nav-item-dropdown">
+<label class="nav-tab-btn" for="tab-explore">
+<i class="fa-solid fa-layer-group"></i> Categories <i class="fa-solid fa-chevron-down" style="font-size:0.6rem; margin-left:0.1rem;"></i>
+</label>
+<div class="mega-menu">
+<div class="mega-menu-grid">
+<div class="mega-column">
+<div class="mega-title"><i class="fa-brands fa-windows"></i> Operating Systems</div>
+<label class="mega-link" for="tab-explore">Windows Software</label>
+<label class="mega-link" for="tab-explore">macOS Software</label>
+<label class="mega-link" for="tab-explore">Linux Software</label>
+<label class="mega-link" for="tab-explore">Android Utilities</label>
+</div>
+<div class="mega-column">
+<div class="mega-title"><i class="fa-solid fa-code"></i> Engineering &amp; Dev</div>
+<label class="mega-link" for="tab-explore">Developer Tools</label>
+<label class="mega-link" for="tab-explore">Cybersecurity</label>
+<label class="mega-link" for="tab-explore">AI &amp; Machine Learning</label>
+<label class="mega-link" for="tab-explore">Cloud Computing</label>
+</div>
+<div class="mega-column">
+<div class="mega-title"><i class="fa-solid fa-briefcase"></i> Enterprise &amp; Creative</div>
+<label class="mega-link" for="tab-explore">Business &amp; Productivity</label>
+<label class="mega-link" for="tab-explore">Graphics &amp; Design</label>
+<label class="mega-link" for="tab-explore">Education &amp; Research</label>
+<label class="mega-link" for="tab-explore">Web Applications</label>
+</div>
+<div class="mega-column mega-featured">
+<div class="mega-title"><i class="fa-solid fa-star" style="color:var(--accent-highlight);"></i> Curated Bundle</div>
+<p style="font-size:0.78rem; margin-bottom:0.5rem; color:var(--text-secondary);">Full-Stack Developer Suite with 9 top tools.</p>
+<label class="btn-primary" for="tab-collections" style="font-size:0.7rem; padding:0.35rem 0.6rem;">Explore Bundle</label>
+</div>
+</div>
+</div>
+</li>
+<!-- Collections -->
+<li><label class="nav-tab-btn nav-tab-collections" for="tab-collections"><i class="fa-solid fa-cubes"></i> Collections <span class="badge-pill">NEW</span></label></li>
+<!-- Developers -->
+<li><label class="nav-tab-btn nav-tab-dev" for="tab-dev"><i class="fa-solid fa-code"></i> Developers</label></li>
+<!-- Dashboard & Account Dropdown -->
+<li class="nav-item-dropdown">
+<label class="nav-tab-btn nav-tab-dashboard nav-tab-license" for="tab-dashboard">
+<i class="fa-solid fa-user-shield"></i> Account <i class="fa-solid fa-chevron-down" style="font-size:0.6rem; margin-left:0.1rem;"></i>
+</label>
+<div class="simple-dropdown">
+<label class="dropdown-link" for="tab-dashboard"><i class="fa-solid fa-chart-line"></i> User Dashboard</label>
+<label class="dropdown-link" for="tab-license"><i class="fa-solid fa-key"></i> XE License Manager</label>
+<label class="dropdown-link" for="tab-downloads"><i class="fa-solid fa-download"></i> My Downloads</label>
+<label class="dropdown-link" for="tab-premium"><i class="fa-solid fa-crown"></i> Premium Subscriptions</label>
+</div>
+</li>
+<!-- What's New / News -->
+<li><label class="nav-tab-btn nav-tab-news" for="tab-news"><i class="fa-solid fa-newspaper"></i> News</label></li>
+<!-- More Dropdown -->
+<li class="nav-item-dropdown">
+<span class="nav-tab-btn"><i class="fa-solid fa-ellipsis"></i> More <i class="fa-solid fa-chevron-down" style="font-size:0.6rem;"></i></span>
+<div class="simple-dropdown">
+<label class="dropdown-link" for="tab-compare"><i class="fa-solid fa-code-compare"></i> Software Matrix</label>
+<label class="dropdown-link" for="tab-verifier"><i class="fa-solid fa-fingerprint"></i> SHA-256 Auditor</label>
+<label class="dropdown-link" for="tab-help"><i class="fa-solid fa-circle-question"></i> Help &amp; FAQs</label>
+<label class="dropdown-link" for="tab-admin"><i class="fa-solid fa-shield-halved"></i> Admin Portal</label>
+</div>
+</li>
+</ul>
+</nav>
+<!-- Right Action Bar -->
+<div class="header-actions">
+<!-- Search Bar -->
+<div class="header-search">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input placeholder="Search software..." type="text"/>
+<div class="search-suggestions">
+<div class="suggestion-item"><i class="fa-solid fa-terminal" style="color:var(--accent-primary);"></i> <span>XE.STORE CodeStudio Pro</span></div>
+<div class="suggestion-item"><i class="fa-solid fa-shield" style="color:var(--accent-primary);"></i> <span>CyberShield Security OS</span></div>
+<div class="suggestion-item"><i class="fa-solid fa-brain" style="color:var(--accent-primary);"></i> <span>NeuroData AI Pipeline</span></div>
+</div>
+</div>
+<!-- Wishlist Drawer Trigger -->
+<label class="icon-btn" for="cart-drawer-toggle" title="Wishlist &amp; Cart">
+<i class="fa-regular fa-bookmark"></i>
+<span class="icon-btn-badge">2</span>
+</label>
+<!-- Downloads Icon -->
+<label class="icon-btn nav-tab-downloads" for="tab-downloads" title="Downloads Center">
+<i class="fa-solid fa-download"></i>
+<span class="icon-btn-badge">1</span>
+</label>
+<!-- Theme Switch Toggle -->
+<label class="icon-btn" for="theme-toggle" title="Toggle Light/Dark Theme">
+<i class="fa-solid fa-circle-half-stroke"></i>
+</label>
+<!-- Single account icon with both Login and Sign Up actions beneath it -->
+<div aria-label="Account actions" class="header-account-control">
+<i aria-hidden="true" class="fa-solid fa-circle-user auth-shared-icon"></i>
+<div class="auth-combined-links">
+<button class="auth-btn-login auth-btn-text" type="button">Login</button>
+<span aria-hidden="true" class="auth-link-divider">|</span>
+<button class="auth-btn-register auth-btn-text" type="button">Sign Up</button>
+</div>
+</div>
+<!-- Mobile Menu Bar Toggle Button -->
+<label class="icon-btn mobile-menu-btn" for="mobile-menu-toggle" title="Open Navigation Menu">
+<i class="fa-solid fa-bars"></i>
+</label>
+</div>
+</div>
+</div>
+</header>
+<!-- MAIN MULTI-PAGE APPLICATION CONTAINER -->
+<main class="app-main">
+<!-- ================= 1. HOMEPAGE VIEW ================= -->
+<div class="view-content view-home">
+<!-- Hero Section -->
+<section class="hero-container">
+<div class="container hero-grid">
+<div>
+<div class="hero-badge">
+<span class="hero-badge-dot"></span>
+              OFFICIAL XE.STORE MARKETPLACE
+            </div>
+<h1 class="hero-title">Discover. Verify. <span>Download. Manage.</span></h1>
+<p class="hero-subtitle">XE.STORE is your destination for software discovery, security and verification, trusted downloads, software management, and a growing developer marketplace.</p>
+<div class="hero-search-box">
+<input placeholder="Search 15,000+ software, utilities &amp; tools..." type="text"/>
+<label class="btn-primary" for="tab-explore" style="cursor:pointer;"><i class="fa-solid fa-magnifying-glass"></i> Search</label>
+</div>
+<div class="hero-buttons">
+<label class="btn-primary" for="tab-explore" style="padding: 0.7rem 1.6rem; cursor:pointer;">Explore Software</label>
+<label class="btn-secondary" for="tab-features" style="padding: 0.7rem 1.6rem; cursor:pointer;"><i class="fa-solid fa-bolt"></i> Core Features</label>
+<label class="btn-secondary" for="tab-collections" style="padding: 0.7rem 1.2rem; cursor:pointer;">Browse Collections</label>
+</div>
+<div class="hero-stats-row">
+<div>
+<div class="stat-number">15,000+</div>
+<div class="stat-lbl">Verified Software</div>
+</div>
+<div>
+<div class="stat-number">4.9 / 5.0</div>
+<div class="stat-lbl">Trust Score</div>
+</div>
+<div>
+<div class="stat-number">12.4M+</div>
+<div class="stat-lbl">Direct Downloads</div>
+</div>
+</div>
+</div>
+<!-- Hero Showcase Frame -->
+<div class="hero-showcase-frame">
+<div class="showcase-img-container">
+<img alt="XE.STORE Digital Dashboard Preview" data-alt="Futuristic software interface dashboard displayed on glowing glass monitor with scarlet accent highlights, neon red telemetry charts, dark metallic grid background, crisp minimalist layout, high octane cyber tech aesthetic, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/ba7dwGSFNDVcj6MQOyjkb8?authuser=0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Live Telemetry Bar -->
+<div class="container">
+<div class="telemetry-bar">
+<div class="telemetry-item">
+<span class="status-dot-green"></span>
+<strong>Global Node Network:</strong> Operational (99.99%)
+          </div>
+<div class="telemetry-item"><i class="fa-solid fa-server" style="color:var(--accent-primary);"></i> US-East Node: 14ms</div>
+<div class="telemetry-item"><i class="fa-solid fa-server" style="color:var(--accent-primary);"></i> EU-Central Node: 28ms</div>
+<div class="telemetry-item"><i class="fa-solid fa-server" style="color:var(--accent-primary);"></i> AP-South Node: 42ms</div>
+<div class="telemetry-item"><i class="fa-solid fa-shield-halved" style="color:#10B981;"></i> RSA-4096 Signatures Verified</div>
+</div>
+</div>
+<!-- Key Features Summary Section on Homepage -->
+<section class="section-spacing">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">ENGINEERED FOR EXCELLENCE</span>
+<h2 class="section-title">Key Marketplace Features</h2>
+</div>
+<label class="btn-secondary" for="tab-features" style="cursor:pointer;">Explore All Features →</label>
+</div>
+<div class="grid-3">
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-shield-check"></i></div>
+<h3 style="font-size:1.15rem; margin-bottom:0.5rem;">Cryptographic SHA Verification</h3>
+<p>Every executable file is audited against SHA-256 binary ledgers to guarantee digital integrity.</p>
+</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-bolt"></i></div>
+<h3 style="font-size:1.15rem; margin-bottom:0.5rem;">Instant Global Delivery</h3>
+<p>High-capacity distributed mirror CDN nodes deliver unthrottled zero-latency download speeds.</p>
+</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-key"></i></div>
+<h3 style="font-size:1.15rem; margin-bottom:0.5rem;">XE License Manager</h3>
+<p>Track, unmask product keys, audit device activations, and renew subscriptions seamlessly.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Categories Grid -->
+<section class="section-spacing" style="background: var(--bg-secondary);">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">PLATFORMS &amp; ECOSYSTEMS</span>
+<h2 class="section-title">Popular Software Categories</h2>
+</div>
+<label class="btn-secondary" for="tab-explore" style="cursor:pointer;">View All Categories →</label>
+</div>
+<div class="grid-4">
+<div class="category-card"><div class="category-icon"><i class="fa-brands fa-windows"></i></div><div><div class="category-title">Windows</div><div class="category-count">4,820 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-brands fa-apple"></i></div><div><div class="category-title">macOS</div><div class="category-count">3,150 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-brands fa-linux"></i></div><div><div class="category-title">Linux</div><div class="category-count">2,410 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-brands fa-android"></i></div><div><div class="category-title">Android</div><div class="category-count">1,890 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-globe"></i></div><div><div class="category-title">Web Apps</div><div class="category-count">1,240 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-brain"></i></div><div><div class="category-title">AI Tools</div><div class="category-count">940 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-shield-halved"></i></div><div><div class="category-title">Cybersecurity</div><div class="category-count">780 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-code"></i></div><div><div class="category-title">Developer Tools</div><div class="category-count">2,100 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-gauge-high"></i></div><div><div class="category-title">Productivity</div><div class="category-count">1,560 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-briefcase"></i></div><div><div class="category-title">Business</div><div class="category-count">1,120 Apps</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-graduation-cap"></i></div><div><div class="category-title">Education</div><div class="category-count">850 Apps</div></div></div>
+</div>
+</div>
+</section>
+<!-- Featured Software Cards Grid -->
+<section class="section-spacing">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">CURATED HIGHLIGHTS</span>
+<h2 class="section-title">Featured Software</h2>
+</div>
+</div>
+<div class="grid-3">
+<!-- App Card 1 -->
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-terminal"></i></div>
+<div class="app-meta">
+<div class="app-title">XE.STORE CodeStudio <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Developer Tools • IDE</div>
+</div>
+</div>
+<p class="app-description">Next-generation lightweight GPU-accelerated code editor with built-in AI copilot and SHA-256 binary validation.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.9 (14.2k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 142.5k downloads</div>
+<div class="price-tag">$49.00 / Free Tier</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+<label class="btn-secondary" for="tab-downloads"><i class="fa-solid fa-download"></i></label>
+</div>
+</div>
+</div>
+<!-- App Card 2 -->
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-shield"></i></div>
+<div class="app-meta">
+<div class="app-title">CyberShield Security <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Cybersecurity • OS Guard</div>
+</div>
+</div>
+<p class="app-description">Real-time zero-trust malware protection, digital signature auditing, and kernel level vulnerability monitoring.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.8 (8.9k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 89k downloads</div>
+<div class="price-tag free">Free Trial</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+<label class="btn-secondary" for="tab-downloads"><i class="fa-solid fa-download"></i></label>
+</div>
+</div>
+</div>
+<!-- App Card 3 -->
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-brain"></i></div>
+<div class="app-meta">
+<div class="app-title">NeuroData AI Studio <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">AI Tools • Local LLMs</div>
+</div>
+</div>
+<p class="app-description">Local LLM model executor and dataset pipeline organizer with high throughput memory optimization.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.9 (3.4k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 34k downloads</div>
+<div class="price-tag">$29.99</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+<label class="btn-secondary" for="tab-downloads"><i class="fa-solid fa-download"></i></label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending & Most Downloaded Showcase -->
+<section class="section-spacing" style="background: var(--bg-secondary);">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">TOP MARKETPLACE TRENDS</span>
+<h2 class="section-title">Trending &amp; Most Downloaded</h2>
+</div>
+</div>
+<div class="grid-3">
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-diagram-project"></i></div>
+<div class="app-meta">
+<div class="app-title">OmniFlow Automation <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Productivity • Workflow</div>
+</div>
+</div>
+<p class="app-description">Automate desktop tasks, API webhooks, and local system operations with drag-and-drop workflow node graphs.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.7 (5.2k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 52k downloads</div>
+<div class="price-tag free">100% Free</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+</div>
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-server"></i></div>
+<div class="app-meta">
+<div class="app-title">CloudDeploy Manager <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">DevOps • Kubernetes</div>
+</div>
+</div>
+<p class="app-description">Multi-cloud cluster orchestration dashboard with automated SSH keys and docker container management.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.9 (2.1k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 21k downloads</div>
+<div class="price-tag free">Open Source</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+</div>
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-palette"></i></div>
+<div class="app-meta">
+<div class="app-title">PixelCraft Vector <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Design • Graphics</div>
+</div>
+</div>
+<p class="app-description">Hardware-accelerated vector art generator, UI wireframing tool, and high precision icon design suite.</p>
+</div>
+<div>
+<div class="card-stats">
+<div class="stat-rating"><i class="fa-solid fa-star"></i> 4.8 (1.8k)</div>
+<div class="stat-downloads"><i class="fa-solid fa-download"></i> 18k downloads</div>
+<div class="price-tag">$39.99</div>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Developers -->
+<section class="section-spacing">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">VERIFIED PUBLISHERS</span>
+<h2 class="section-title">Featured Software Developers</h2>
+</div>
+</div>
+<div class="grid-4">
+<div class="dev-card">
+<div class="dev-avatar">XE</div>
+<div>
+<strong style="font-size:1rem;">XE.STORE Labs</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);"><i class="fa-solid fa-circle-check" style="color:#38BDF8;"></i> Verified Enterprise</div>
+<div style="font-size:0.75rem; color:var(--accent-primary); font-weight:700; margin-top:0.2rem;">18 Published Apps</div>
+</div>
+</div>
+<div class="dev-card">
+<div class="dev-avatar" style="background: linear-gradient(135deg, #10B981 0%, #046A38 100%);">CS</div>
+<div>
+<strong style="font-size:1rem;">CyberShield Inc</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);"><i class="fa-solid fa-circle-check" style="color:#38BDF8;"></i> Verified Security</div>
+<div style="font-size:0.75rem; color:#10B981; font-weight:700; margin-top:0.2rem;">12 Published Apps</div>
+</div>
+</div>
+<div class="dev-card">
+<div class="dev-avatar" style="background: linear-gradient(135deg, #FF8A3D 0%, #B84300 100%);">NT</div>
+<div>
+<strong style="font-size:1rem;">NeuroData Systems</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);"><i class="fa-solid fa-circle-check" style="color:#38BDF8;"></i> Verified AI Lab</div>
+<div style="font-size:0.75rem; color:var(--accent-highlight); font-weight:700; margin-top:0.2rem;">8 Published Apps</div>
+</div>
+</div>
+<div class="dev-card">
+<div class="dev-avatar" style="background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);">DF</div>
+<div>
+<strong style="font-size:1rem;">DevFlow Tools</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);"><i class="fa-solid fa-circle-check" style="color:#38BDF8;"></i> Verified Partner</div>
+<div style="font-size:0.75rem; color:#3B82F6; font-weight:700; margin-top:0.2rem;">15 Published Apps</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose XE.STORE -->
+<section class="section-spacing" style="background: var(--bg-secondary);">
+<div class="container">
+<div class="section-header">
+<div>
+<span class="section-tag">THE XE.STORE PROMISE</span>
+<h2 class="section-title">Why Choose XE.STORE</h2>
+</div>
+</div>
+<div class="grid-3">
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-shield-heart"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Trusted Software</h3>
+<p>Every software title published on XE.STORE undergoes rigorous binary scanning to ensure 100% clean installation files.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-file-shield"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Verified Downloads</h3>
+<p>Cryptographic SHA-256 checksums and digital signature validation guarantees original publisher file integrity.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-lock"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Secure Download Experience</h3>
+<p>Direct high-speed mirror nodes backed by distributed cloud infrastructure ensure zero bandwidth throttling.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-rotate"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Regular Updates</h3>
+<p>Instant release notifications and direct update patch distribution keep your software library current.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-circle-info"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Transparent Information</h3>
+<p>Comprehensive release notes, detailed system requirements, and unedited peer reviews before purchase.</p>
+</div>
+<div class="pillar-card">
+<div class="pillar-icon"><i class="fa-solid fa-headset"></i></div>
+<h3 style="font-size:1.1rem; margin-bottom:0.5rem;">Dedicated Support</h3>
+<p>24/7 technical customer support and license recovery backed directly by the XE.STORE ecosystem team.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Banner -->
+<section class="section-spacing">
+<div class="container">
+<div class="form-box" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 3rem 2rem; text-align:center; max-width:850px; margin:0 auto;">
+<span class="section-tag">STAY AHEAD</span>
+<h2 class="section-title" style="margin-bottom: 0.8rem;">Subscribe to Software Releases</h2>
+<p style="margin-bottom: 1.5rem;">Get notified about new verified releases, exclusive software discounts, and developer updates.</p>
+<div style="display:flex; gap:0.5rem; max-width: 540px; margin:0 auto; flex-wrap:wrap;">
+<input class="form-control" placeholder="Enter your email address..." style="flex:1; min-width:200px;" type="email"/>
+<button class="btn-primary" style="white-space:nowrap; width:100%; max-width:180px;">Subscribe Now</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- ================= 2. FEATURES VIEW ================= -->
+<div class="view-content view-features">
+<div class="container section-spacing">
+<!-- Features Hero -->
+<div class="collections-hero" style="background: linear-gradient(135deg, rgba(230, 57, 70, 0.2) 0%, rgba(16, 19, 26, 0.95) 100%);">
+<span class="section-tag"><i class="fa-solid fa-bolt" style="color:var(--accent-primary);"></i> CORE PLATFORM FEATURES</span>
+<h1 style="font-size:2.6rem; font-weight:900; margin-bottom:0.8rem;">Engineered for Speed, Integrity &amp; Security</h1>
+<p style="font-size:1.1rem; max-width:720px; margin-bottom:1.75rem;">Discover how XE.STORE redefines digital product distribution with cutting-edge cryptographic auditing, instant mirror delivery, and zero-trust security architecture.</p>
+<div style="display:flex; gap:0.85rem; flex-wrap:wrap;">
+<label class="btn-primary" for="tab-explore" style="padding:0.65rem 1.4rem; cursor:pointer;">Explore Software</label>
+<label class="btn-secondary" for="tab-verifier" style="padding:0.65rem 1.4rem; cursor:pointer;"><i class="fa-solid fa-fingerprint"></i> Test SHA Auditor</label>
+</div>
+</div>
+<!-- 6 Primary Features Grid -->
+<div class="section-header">
+<div>
+<span class="section-tag">CORE CAPABILITIES</span>
+<h2 class="section-title">Why XE.STORE Leads the Digital Marketplace</h2>
+</div>
+</div>
+<div class="grid-3" style="margin-bottom:3rem;">
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-fingerprint"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">1. Cryptographic SHA-256 Validation</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Every executable, binary, and digital download on XE.STORE is cryptographically signed and hash-validated before release.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:var(--accent-primary); font-weight:700;">Zero Risk of File Tampering</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-shield-virus"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">2. 70+ Antivirus Engine Pre-Scan</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Automated multi-engine malware pipeline scans every upload against known threats, zero-day vulnerabilities, and adware.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:#10B981; font-weight:700;">100% Malware-Free Guarantee</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-key"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">3. Unified License Manager Vault</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Manage product keys, unmask perpetual licenses, manage device slots, and handle renewals in one centralized user vault.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:var(--accent-highlight); font-weight:700;">Automated Key Unmasking &amp; Sync</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">4. High-Speed Global Mirror CDN</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Edge-cached distribution nodes in North America, Europe, and Asia-Pacific deliver unthrottled gigabit download speeds.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:#38BDF8; font-weight:700;">Global Mirror Latency &lt; 30ms</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-cubes-stacked"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">5. Curated Multi-App Workflow Collections</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Pre-assembled software bundles designed for Developers, AI Engineers, Cybersecurity Analysts, Students, and Designers.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:var(--accent-primary); font-weight:700;">Save Up To 45% on Bundles</div>
+</div>
+<div class="feature-highlight-card">
+<div>
+<div class="feature-icon-badge"><i class="fa-solid fa-laptop-code"></i></div>
+<h3 style="font-size:1.2rem; margin-bottom:0.6rem;">6. Developer Portal &amp; Telemetry</h3>
+<p style="font-size:0.92rem; line-height:1.6;">Independent software vendors and developers gain direct upload tools, SHA calculation APIs, and real-time conversion insights.</p>
+</div>
+<div style="margin-top:1.25rem; font-size:0.78rem; color:#10B981; font-weight:700;">Instant Developer Onboarding</div>
+</div>
+</div>
+<!-- Infrastructure & Security Deep Dive -->
+<div class="grid-2">
+<div class="form-box">
+<h3 style="font-size:1.3rem; margin-bottom:1rem;"><i class="fa-solid fa-server" style="color:var(--accent-primary);"></i> High-Octane Infrastructure</h3>
+<ul style="list-style:none; display:flex; flex-direction:column; gap:0.85rem; font-size:0.92rem; color:var(--text-secondary);">
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>Zero-Latency Downloads:</strong> Smart routing picks the nearest operational server node automatically.</li>
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>Cryptographic Signatures:</strong> RSA 4096-bit signatures embedded on every release installer.</li>
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>Automatic Delta Patching:</strong> Upgrade installed software with lightweight differential updates.</li>
+</ul>
+</div>
+<div class="form-box">
+<h3 style="font-size:1.3rem; margin-bottom:1rem;"><i class="fa-solid fa-user-shield" style="color:var(--accent-primary);"></i> User Privacy &amp; Data Control</h3>
+<ul style="list-style:none; display:flex; flex-direction:column; gap:0.85rem; font-size:0.92rem; color:var(--text-secondary);">
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>No Invasive DRM:</strong> Transparent licensing that respects customer freedom and offline usage.</li>
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>Instant License Recovery:</strong> Lost your product key? Recover it anytime via your XE License Vault.</li>
+<li><i class="fa-solid fa-check" style="color:#10B981; margin-right:0.5rem;"></i> <strong>Verified Community Ratings:</strong> Real, unedited reviews exclusively from verified software downloaders.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 3. SOFTWARE DISCOVERY (EXPLORE) VIEW ================= -->
+
+<section aria-labelledby="xe-platform-title" class="section-spacing xe-brand-platform">
+<div class="container">
+<div class="xe-brand-intro">
+<span class="section-tag">THE XE.STORE PROMISE</span>
+<h2 id="xe-platform-title">Discover. Verify. Download. Manage.</h2>
+<p>One connected experience for finding the right software, checking its integrity, downloading with confidence, and keeping every tool organised.</p>
+</div>
+<div class="xe-pillar-grid">
+<article class="xe-pillar-card"><span class="xe-pillar-icon"><i class="fa-solid fa-compass"></i></span><span class="xe-pillar-no">01 / DISCOVER</span><h3>Software Discovery</h3><p>Explore curated categories, collections, trending tools, smart search and useful alternatives.</p><label class="xe-pillar-link" for="tab-explore">Explore software <i class="fa-solid fa-arrow-right"></i></label></article>
+<article class="xe-pillar-card"><span class="xe-pillar-icon"><i class="fa-solid fa-shield-halved"></i></span><span class="xe-pillar-no">02 / VERIFY</span><h3>Software Security &amp; Verification</h3><p>Review file integrity information, SHA-256 checksums, publisher details and available security signals.</p><label class="xe-pillar-link" for="tab-verifier">Open verifier <i class="fa-solid fa-arrow-right"></i></label></article>
+<article class="xe-pillar-card"><span class="xe-pillar-icon"><i class="fa-solid fa-cloud-arrow-down"></i></span><span class="xe-pillar-no">03 / DOWNLOAD</span><h3>Trusted Downloads</h3><p>Find clear version, platform, file-size and download information before choosing a release.</p><label class="xe-pillar-link" for="tab-downloads">Download centre <i class="fa-solid fa-arrow-right"></i></label></article>
+<article class="xe-pillar-card"><span class="xe-pillar-icon"><i class="fa-solid fa-layer-group"></i></span><span class="xe-pillar-no">04 / MANAGE</span><h3>Software Management</h3><p>Keep downloads, licences, saved items and account activity together in one organised interface.</p><label class="xe-pillar-link" for="tab-dashboard">View dashboard <i class="fa-solid fa-arrow-right"></i></label></article>
+<article class="xe-pillar-card"><span class="xe-pillar-icon"><i class="fa-solid fa-code"></i></span><span class="xe-pillar-no">05 / BUILD</span><h3>Developer Marketplace</h3><p>Give publishers a clear place to present products, manage releases and review marketplace insights.</p><label class="xe-pillar-link" for="tab-dev">Developer portal <i class="fa-solid fa-arrow-right"></i></label></article>
+</div>
+<div class="xe-experience-band"><div><span class="section-tag">BUILT AROUND YOUR WORKFLOW</span><h3>From discovery to management — all in one place.</h3><p>Explore the marketplace experience and its tools.</p></div><div class="xe-band-actions"><label class="btn-primary" for="tab-explore">Explore marketplace</label><label class="btn-secondary" for="tab-features">See platform features</label></div></div>
+</div>
+</section>
+<div class="view-content view-explore">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">ADVANCED DISCOVERY</span>
+<h2 class="section-title">Explore All Software</h2>
+</div>
+<div style="display:flex; gap:0.75rem; align-items:center;">
+<select class="form-control" style="width: auto; padding: 0.45rem 1rem;">
+<option>Sort by: Popularity</option>
+<option>Sort by: Newest First</option>
+<option>Sort by: Most Downloaded</option>
+<option>Sort by: Highest Rated</option>
+</select>
+</div>
+</div>
+<div class="explore-layout">
+<!-- Filter Sidebar -->
+<aside class="filter-sidebar">
+<div class="filter-group">
+<div class="filter-label">Categories</div>
+<div class="checkbox-list">
+<label class="custom-checkbox"><input checked="" type="checkbox"/> Developer Tools (2,100)</label>
+<label class="custom-checkbox"><input checked="" type="checkbox"/> Cybersecurity (780)</label>
+<label class="custom-checkbox"><input type="checkbox"/> AI &amp; Data Science (940)</label>
+<label class="custom-checkbox"><input type="checkbox"/> Productivity (1,560)</label>
+<label class="custom-checkbox"><input type="checkbox"/> Graphics &amp; Design (820)</label>
+</div>
+</div>
+<div class="filter-group">
+<div class="filter-label">Operating System</div>
+<div class="checkbox-list">
+<label class="custom-checkbox"><input checked="" type="checkbox"/> Windows 11 / 10</label>
+<label class="custom-checkbox"><input checked="" type="checkbox"/> macOS (Apple Silicon)</label>
+<label class="custom-checkbox"><input checked="" type="checkbox"/> Linux (x86_64 / ARM)</label>
+<label class="custom-checkbox"><input type="checkbox"/> Android</label>
+</div>
+</div>
+<div class="filter-group">
+<div class="filter-label">Pricing Model</div>
+<div class="checkbox-list">
+<label class="custom-checkbox"><input checked="" name="price-filter" type="radio"/> All Products</label>
+<label class="custom-checkbox"><input name="price-filter" type="radio"/> 100% Free</label>
+<label class="custom-checkbox"><input name="price-filter" type="radio"/> Paid / One-Time</label>
+<label class="custom-checkbox"><input name="price-filter" type="radio"/> Subscriptions</label>
+</div>
+</div>
+<div class="filter-group">
+<div class="filter-label">Verified Publisher</div>
+<div class="checkbox-list">
+<label class="custom-checkbox"><input checked="" type="checkbox"/> Show Verified Only</label>
+</div>
+</div>
+</aside>
+<!-- Main Grid Products -->
+<div class="grid-2">
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-terminal"></i></div>
+<div class="app-meta">
+<div class="app-title">XE.STORE CodeStudio Pro <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Developer Tools</div>
+</div>
+</div>
+<p class="app-description">GPU-accelerated IDE with intelligent code completion and remote container execution.</p>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-shield"></i></div>
+<div class="app-meta">
+<div class="app-title">CyberShield OS Security <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Cybersecurity</div>
+</div>
+</div>
+<p class="app-description">Kernel-level security monitor with automated SHA-256 binary validation.</p>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-brain"></i></div>
+<div class="app-meta">
+<div class="app-title">NeuroData AI Studio <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">AI &amp; Data Science</div>
+</div>
+</div>
+<p class="app-description">Local LLM model executor and dataset pipeline organizer.</p>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+<div class="software-card">
+<div>
+<div class="card-top">
+<div class="app-icon"><i class="fa-solid fa-diagram-project"></i></div>
+<div class="app-meta">
+<div class="app-title">OmniFlow Productivity <i class="fa-solid fa-circle-check verified-icon"></i></div>
+<div class="app-category">Productivity</div>
+</div>
+</div>
+<p class="app-description">Automate desktop tasks and local API webhooks seamlessly.</p>
+</div>
+<div class="card-actions">
+<label class="btn-primary" for="tab-details">View Details</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 4. XE.STORE COLLECTIONS VIEW ================= -->
+<div class="view-content view-collections">
+<div class="container section-spacing">
+<!-- Hero Header -->
+<div class="collections-hero">
+<span class="section-tag">CURATED BUNDLES • XE.STORE COLLECTIONS</span>
+<h1 style="font-size:2.6rem; font-weight:900; margin-bottom:0.8rem;">The Right Tools. Curated for You.</h1>
+<p style="font-size:1.1rem; max-width:680px; margin-bottom:1.75rem;">Discover carefully selected software collections and multi-app bundles organized for every workflow, role, and industry requirement.</p>
+<div style="display:flex; gap:0.75rem; max-width:500px; flex-wrap:wrap;">
+<input class="form-control" placeholder="Search collections (e.g. Student, Developer)..." style="flex:1; min-width:200px;" type="text"/>
+<button class="btn-primary" style="width:100%; max-width:140px;">Explore</button>
+</div>
+</div>
+<!-- Collection Categories Grid (All 12 Categories) -->
+<div class="section-header">
+<div>
+<span class="section-tag">WORKFLOW CATEGORIES</span>
+<h2 class="section-title">Explore Collection Categories</h2>
+</div>
+</div>
+<div class="grid-4" style="margin-bottom: 3rem;">
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-user-graduate"></i></div><div><div class="category-title">1. Student Essentials</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-code"></i></div><div><div class="category-title">2. Developer Toolkit</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-robot"></i></div><div><div class="category-title">3. AI &amp; Machine Learning</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-user-shield"></i></div><div><div class="category-title">4. Cybersecurity Toolkit</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-briefcase"></i></div><div><div class="category-title">5. Business Productivity</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-rocket"></i></div><div><div class="category-title">6. Startup Essentials</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-paint-brush"></i></div><div><div class="category-title">7. Creative &amp; Design Tools</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-cloud"></i></div><div><div class="category-title">8. Cloud Computing</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-chart-pie"></i></div><div><div class="category-title">9. Data Science &amp; Analytics</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-file-lines"></i></div><div><div class="category-title">10. Office &amp; Productivity</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-server"></i></div><div><div class="category-title">11. System Administration</div></div></div>
+<div class="category-card"><div class="category-icon"><i class="fa-solid fa-book-bookmark"></i></div><div><div class="category-title">12. Education &amp; Research</div></div></div>
+</div>
+<!-- Featured Collections Showcase -->
+<div class="section-header">
+<div>
+<span class="section-tag">EDITOR'S SELECTION</span>
+<h2 class="section-title">Featured Curated Bundles</h2>
+</div>
+</div>
+<div class="grid-3">
+<!-- Collection Card 1 -->
+<div class="collection-card">
+<img alt="Developer Toolkit Collection" class="collection-cover" data-alt="Developer tools conceptual artwork with dark titanium hardware elements, subtle red laser lines across circuit pattern background, dark industrial cyber aesthetic, crisp geometric composition, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/bpvvndIq4t5fteemCkm_ey?authuser=0"/>
+<div class="collection-body">
+<div>
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">Developer Toolkit</span>
+<h3 class="collection-title">Ultimate Full-Stack Developer Suite</h3>
+<p>9 essential applications including XE.STORE CodeStudio, CloudDeploy Orchestrator, GitKraken, and local Docker control panels.</p>
+</div>
+<div class="collection-meta">
+<span><i class="fa-solid fa-cubes"></i> 9 Products</span>
+<span>Updated 2 days ago</span>
+</div>
+<button class="btn-primary" style="margin-top:1.25rem; width:100%;">View Collection Bundle</button>
+</div>
+</div>
+<!-- Collection Card 2 -->
+<div class="collection-card">
+<img alt="AI Toolkit Collection" class="collection-cover" data-alt="Abstract neural artificial intelligence mesh visualization with glowing crimson and orange node lines on dark slate background, cyber tech layout, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/b6BtDY8ojp4eRxDrDpF_gi?authuser=0"/>
+<div class="collection-body">
+<div>
+<span class="badge-pill badge-orange" style="margin-bottom:0.5rem; display:inline-block;">AI &amp; Data Science</span>
+<h3 class="collection-title">AI Engineer &amp; ML Starter Pack</h3>
+<p>7 tools for local LLM inference, dataset normalization, model quantization, and PyTorch environment monitoring.</p>
+</div>
+<div class="collection-meta">
+<span><i class="fa-solid fa-cubes"></i> 7 Products</span>
+<span>Updated Yesterday</span>
+</div>
+<button class="btn-primary" style="margin-top:1.25rem; width:100%;">View Collection Bundle</button>
+</div>
+</div>
+<!-- Collection Card 3 -->
+<div class="collection-card">
+<img alt="Cybersecurity Collection" class="collection-cover" data-alt="Abstract cyber security shield geometry in dark carbon fiber and glowing red wireframe accents, sleek metallic finish, high octane technical aesthetic, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/9GBR6GpuBd56NPeHKRqkpo?authuser=0"/>
+<div class="collection-body">
+<div>
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">Cybersecurity</span>
+<h3 class="collection-title">Zero-Trust Cybersecurity Field Kit</h3>
+<p>12 defense software utilities featuring CyberShield Security, Wireshark Pro, checksum verifiers, and encrypted vaults.</p>
+</div>
+<div class="collection-meta">
+<span><i class="fa-solid fa-cubes"></i> 12 Products</span>
+<span>Updated 1 week ago</span>
+</div>
+<button class="btn-primary" style="margin-top:1.25rem; width:100%;">View Collection Bundle</button>
+</div>
+</div>
+</div>
+<!-- Personalized Recommendations -->
+<div class="section-header" style="margin-top:3rem;">
+<div>
+<span class="section-tag">TAILORED WORKFLOWS</span>
+<h2 class="section-title">Recommended Collections For You</h2>
+</div>
+</div>
+<div class="grid-2">
+<div class="form-box">
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">For Students</span>
+<h3 style="font-size:1.2rem; margin-bottom:0.4rem;">Student Essentials &amp; STEM Pack</h3>
+<p style="margin-bottom:1rem;">Free student-licensed tools for coding, LaTeX document synthesis, reference management, and graph plotting.</p>
+<button class="btn-secondary">Explore Student Tools</button>
+</div>
+<div class="form-box">
+<span class="badge-pill badge-orange" style="margin-bottom:0.5rem; display:inline-block;">For Creators</span>
+<h3 style="font-size:1.2rem; margin-bottom:0.4rem;">Creative &amp; Design Studio Suite</h3>
+<p style="margin-bottom:1rem;">GPU-accelerated vector art design, 3D modeling, audio editing software, and color grading panels.</p>
+<button class="btn-secondary">Explore Creative Suite</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 5. XE LICENSE MANAGER VIEW ================= -->
+<div class="view-content view-license">
+<div class="container section-spacing">
+<!-- License Header -->
+<div class="license-dashboard-header">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+<div>
+<span class="section-tag">XE LICENSE MANAGER</span>
+<h1 style="font-size:2rem; font-weight:900;">Enterprise License Dashboard</h1>
+<p>Manage your active software licenses, reveal keys, audit device activations, and handle subscription renewals.</p>
+</div>
+<div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+<button class="btn-secondary"><i class="fa-solid fa-file-invoice"></i> Billing History</button>
+<button class="btn-primary"><i class="fa-solid fa-plus"></i> Activate License</button>
+</div>
+</div>
+</div>
+<!-- Overview Metrics Grid -->
+<div class="metric-grid">
+<div class="metric-card">
+<div class="stat-lbl">Total Purchased Licenses</div>
+<div class="metric-val">14</div>
+</div>
+<div class="metric-card">
+<div class="stat-lbl">Active Licenses</div>
+<div class="metric-val active">11</div>
+</div>
+<div class="metric-card">
+<div class="stat-lbl">Expiring Soon</div>
+<div class="metric-val expiring">2</div>
+</div>
+<div class="metric-card">
+<div class="stat-lbl">Expired / Revoked</div>
+<div class="metric-val expired">1</div>
+</div>
+</div>
+<!-- My Licenses Table -->
+<div class="section-header" style="margin-bottom:0.85rem;">
+<div>
+<h2 class="section-title" style="font-size:1.4rem;">My Active Licenses &amp; Product Keys</h2>
+</div>
+</div>
+<div class="license-table-wrap">
+<table class="license-table">
+<thead>
+<tr>
+<th>Software Product</th>
+<th>License Key (Masked)</th>
+<th>Status</th>
+<th>Purchased Date</th>
+<th>Expiration Date</th>
+<th>Device Limit</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody>
+<!-- License Row 1 -->
+<tr>
+<td><strong>XE.STORE CodeStudio Pro 2025</strong><br/><span style="font-size:0.75rem; color:var(--text-muted);">Commercial License</span></td>
+<td>
+<div class="license-key-masked">
+<input class="key-toggle" id="key-1" type="checkbox"/>
+<label class="key-display" for="key-1" style="cursor:pointer;" title="Click to Unmask Key"></label>
+<i class="fa-regular fa-copy" style="cursor:pointer; color:var(--accent-primary);" title="Copy Key"></i>
+</div>
+</td>
+<td><span class="status-badge status-active"><i class="fa-solid fa-circle"></i> Active</span></td>
+<td>Jan 15, 2024</td>
+<td>Dec 31, 2026</td>
+<td>3 / 5 Active</td>
+<td><button class="btn-secondary" style="padding:0.25rem 0.55rem; font-size:0.75rem;">Manage</button></td>
+</tr>
+<!-- License Row 2 -->
+<tr>
+<td><strong>CyberShield Security Enterprise</strong><br/><span style="font-size:0.75rem; color:var(--text-muted);">Subscription Plan</span></td>
+<td>
+<div class="license-key-masked">
+<input class="key-toggle" id="key-2" type="checkbox"/>
+<label class="key-display" for="key-2" style="cursor:pointer;"></label>
+<i class="fa-regular fa-copy" style="cursor:pointer; color:var(--accent-primary);"></i>
+</div>
+</td>
+<td><span class="status-badge status-warning"><i class="fa-solid fa-triangle-exclamation"></i> Expiring Soon</span></td>
+<td>Mar 10, 2024</td>
+<td>In 5 Days</td>
+<td>10 / 10 Active</td>
+<td><button class="btn-primary" style="padding:0.25rem 0.55rem; font-size:0.75rem;">Renew Now</button></td>
+</tr>
+<!-- License Row 3 -->
+<tr>
+<td><strong>NeuroData AI Studio Commercial</strong><br/><span style="font-size:0.75rem; color:var(--text-muted);">Perpetual License</span></td>
+<td>
+<div class="license-key-masked">
+<input class="key-toggle" id="key-3" type="checkbox"/>
+<label class="key-display" for="key-3" style="cursor:pointer;"></label>
+<i class="fa-regular fa-copy" style="cursor:pointer; color:var(--accent-primary);"></i>
+</div>
+</td>
+<td><span class="status-badge status-active"><i class="fa-solid fa-circle"></i> Active</span></td>
+<td>Feb 01, 2024</td>
+<td>Lifetime</td>
+<td>2 / 2 Active</td>
+<td><button class="btn-secondary" style="padding:0.25rem 0.55rem; font-size:0.75rem;">Manage</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Registered Devices & Security Information -->
+<div class="grid-2">
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:0.85rem;"><i class="fa-solid fa-laptop"></i> Registered Devices &amp; Activations</h3>
+<div class="device-list">
+<div class="device-item">
+<div>
+<strong>MacBook Pro M3 Max</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">macOS Sonoma 14.4 • Activated Jan 12</div>
+</div>
+<button class="btn-secondary" style="color:var(--accent-primary); border-color:rgba(230,57,70,0.3); font-size:0.75rem;">Deactivate</button>
+</div>
+<div class="device-item">
+<div>
+<strong>Workstation Desktop RX</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">Windows 11 Pro • Activated Feb 04</div>
+</div>
+<button class="btn-secondary" style="color:var(--accent-primary); border-color:rgba(230,57,70,0.3); font-size:0.75rem;">Deactivate</button>
+</div>
+</div>
+</div>
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:0.85rem;"><i class="fa-solid fa-shield-halved"></i> Security Verification</h3>
+<p style="font-size:0.88rem; margin-bottom:0.85rem;">All licenses issued through XE.STORE are signed with XE.STORE RSA 4096-bit Certificate Authority.</p>
+<div class="checksum-box">
+              SHA-256 License Certificate Hash:<br/>
+              e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 6. USER DASHBOARD VIEW ================= -->
+<div class="view-content view-dashboard">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">USER ACCOUNT</span>
+<h2 class="section-title">My User Dashboard</h2>
+</div>
+</div>
+<div class="grid-3" style="margin-bottom:2rem;">
+<div class="metric-card">
+<div class="stat-lbl">Account Type</div>
+<div class="metric-val" style="font-size:1.4rem;">Enterprise Developer</div>
+</div>
+<div class="metric-card">
+<div class="stat-lbl">Total Downloads</div>
+<div class="metric-val active">48 Apps</div>
+</div>
+<div class="metric-card">
+<div class="stat-lbl">Active Subscriptions</div>
+<div class="metric-val expiring">3 Active</div>
+</div>
+</div>
+<div class="grid-2">
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:1rem;"><i class="fa-solid fa-user-gear"></i> Profile &amp; Account Settings</h3>
+<div class="form-group">
+<label class="form-label">Full Name</label>
+<input class="form-control" type="text" value="Alex Rivera"/>
+</div>
+<div class="form-group">
+<label class="form-label">Email Address</label>
+<input class="form-control" type="email" value="alex.rivera@xe.store"/>
+</div>
+<button class="btn-primary">Save Profile Changes</button>
+</div>
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:1rem;"><i class="fa-solid fa-headset"></i> Support Tickets</h3>
+<div class="device-item" style="margin-bottom:0.75rem;">
+<div>
+<strong>#TK-8942: License Key Reset Request</strong>
+<div style="font-size:0.78rem; color:#10B981;">Status: Resolved</div>
+</div>
+<button class="btn-secondary" style="font-size:0.75rem;">View Ticket</button>
+</div>
+<button class="btn-secondary" style="width:100%; margin-top:0.5rem;"><i class="fa-solid fa-plus"></i> Submit New Support Ticket</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 7. SOFTWARE DETAILS PAGE VIEW ================= -->
+<div class="view-content view-details">
+<div class="container section-spacing">
+<!-- Software Header Banner -->
+<div class="details-hero">
+<div class="details-header-flex">
+<div class="details-app-icon"><i class="fa-solid fa-terminal"></i></div>
+<div class="details-info">
+<h1 class="details-title">XE.STORE CodeStudio Pro 2025</h1>
+<div class="publisher-badge"><i class="fa-solid fa-circle-check"></i> Published by XE.STORE Labs • Verified Enterprise Publisher</div>
+<p style="font-size:1.05rem; max-width:750px;">High-performance, GPU-accelerated integrated development environment with native zero-latency AI code assistance, remote SSH workspace sync, and built-in binary checksum auditing.</p>
+</div>
+</div>
+<div class="details-action-bar">
+<div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+<button class="download-dropdown-btn"><i class="fa-solid fa-download"></i> Download Now (v4.2.1)</button>
+<select class="form-control" style="width:auto; min-width:180px;">
+<option>Windows x64 (.exe)</option>
+<option>macOS Apple Silicon (.dmg)</option>
+<option>Linux x86_64 (.tar.gz)</option>
+</select>
+</div>
+<button class="btn-primary" style="padding:0.75rem 1.4rem;">Buy License — $49.00</button>
+<label class="btn-secondary" for="cart-drawer-toggle" style="padding:0.75rem 1.1rem; cursor:pointer;"><i class="fa-regular fa-bookmark"></i> Add to Wishlist</label>
+</div>
+</div>
+<!-- Specifications & Main Body Grid -->
+<div class="details-grid">
+<div>
+<h2 style="margin-bottom:0.85rem;">Main Features &amp; Capabilities</h2>
+<ul style="list-style: square; padding-left: 1.2rem; color:var(--text-secondary); line-height:1.8; margin-bottom:1.75rem;">
+<li>Instant file loading with ultra-low latency Rust-based core engine.</li>
+<li>Embedded local AI assistant capable of offline code completion.</li>
+<li>Integrated SHA-256 cryptographic executable verification tool.</li>
+<li>Full extension marketplace support compatible with VSCode plugins.</li>
+</ul>
+<h2 style="margin-bottom:0.85rem;">What's New in Version 4.2.1</h2>
+<div class="form-box" style="margin-bottom:1.75rem;">
+<div style="font-weight:700; color:var(--accent-primary); margin-bottom:0.4rem;">Released 2 Days Ago • Build 4.2.1.890</div>
+<p>- Optimized GPU memory footprint during multi-window split view.<br/>- Added support for ARM64 kernel debugging on Linux distributions.<br/>- Resolved minor buffer overflow alert during remote SSH port forwarding.</p>
+</div>
+</div>
+<!-- Specifications Sidebar -->
+<aside>
+<div class="form-box">
+<h3 style="font-size:1.05rem; margin-bottom:0.85rem; border-bottom:1px solid var(--border-color); padding-bottom:0.5rem;">Technical Specifications</h3>
+<div style="font-size:0.85rem; display:flex; flex-direction:column; gap:0.65rem;">
+<div><strong>Current Version:</strong> v4.2.1 Stable</div>
+<div><strong>File Size:</strong> 248.5 MB</div>
+<div><strong>License:</strong> Commercial / Freemium</div>
+<div><strong>Supported Operating Systems:</strong><br/>Windows 11/10, macOS 12+, Ubuntu 22.04+</div>
+<div><strong>SHA-256 Checksum:</strong></div>
+<div class="checksum-box">9f8a3c4b12d5e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<!-- ================= 8. DEVELOPER PORTAL VIEW ================= -->
+<div class="view-content view-dev">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">DEVELOPER DASHBOARD</span>
+<h2 class="section-title">Submit &amp; Manage Your Software</h2>
+</div>
+</div>
+<div class="grid-2">
+<!-- Submission Form -->
+<div class="form-box">
+<h3 style="font-size:1.2rem; margin-bottom:1rem;">Software Submission Form</h3>
+<div class="form-group">
+<label class="form-label">Software Title</label>
+<input class="form-control" placeholder="e.g. My Awesome Utility" type="text"/>
+</div>
+<div class="form-group">
+<label class="form-label">Category</label>
+<select class="form-control">
+<option>Developer Tools</option>
+<option>Cybersecurity</option>
+<option>AI Tools</option>
+<option>Productivity</option>
+</select>
+</div>
+<div class="form-group">
+<label class="form-label">SHA-256 Executable Checksum</label>
+<input class="form-control" placeholder="Enter calculated SHA-256 hash" type="text"/>
+</div>
+<div class="form-group">
+<label class="form-label">Upload Binary (.exe, .dmg, .tar.gz)</label>
+<input class="form-control" type="file"/>
+</div>
+<button class="btn-primary" style="width:100%; margin-top:0.75rem;">Submit for Verification Review</button>
+</div>
+<!-- Analytics Preview -->
+<div class="form-box">
+<h3 style="font-size:1.2rem; margin-bottom:1rem;">Publisher Analytics &amp; Revenue</h3>
+<div class="metric-grid" style="grid-template-columns:1fr 1fr; margin-bottom:1.25rem;">
+<div class="metric-card"><div class="stat-lbl">Publisher Revenue</div><div class="metric-val">$14,820</div></div>
+<div class="metric-card"><div class="stat-lbl">Active Installs</div><div class="metric-val active">189.4k</div></div>
+</div>
+<div style="background:var(--bg-primary); border:1px solid var(--border-color); padding:1.75rem; text-align:center; border-radius:var(--radius-md);">
+<i class="fa-solid fa-chart-area" style="font-size:2.5rem; color:var(--accent-primary); margin-bottom:0.6rem;"></i>
+<p style="font-size:0.88rem;">Publisher telemetry and direct conversion rate charts active.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 9. DOWNLOAD CENTER VIEW ================= -->
+<div class="view-content view-downloads">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">DOWNLOAD MANAGER</span>
+<h2 class="section-title">My Downloads &amp; Active Queue</h2>
+</div>
+</div>
+<div class="form-box">
+<div style="display:flex; flex-direction:column; gap:0.85rem;">
+<div class="device-item">
+<div>
+<strong>XE.STORE CodeStudio Pro v4.2.1 (.exe)</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">248.5 MB • Status: Completed • SHA-256 Verified</div>
+</div>
+<button class="btn-primary"><i class="fa-solid fa-folder-open"></i> Open Installer</button>
+</div>
+<div class="device-item">
+<div>
+<strong>CyberShield Security Ultra v2.0 (.dmg)</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">112.0 MB • Status: Downloading (84%)...</div>
+</div>
+<button class="btn-secondary">Pause</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 10. PREMIUM MARKETPLACE VIEW ================= -->
+<div class="view-content view-premium">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">PREMIUM SOFTWARE MARKETPLACE</span>
+<h2 class="section-title">Subscriptions &amp; Licenses</h2>
+</div>
+</div>
+<div class="grid-3">
+<div class="form-box" style="text-align:center;">
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">Pro Developer</span>
+<h3 style="font-size:1.4rem; margin-bottom:0.5rem;">$19.99 / mo</h3>
+<p style="margin-bottom:1.5rem;">Full access to XE.STORE developer IDE suite &amp; remote SSH sync.</p>
+<button class="btn-primary" style="width:100%;">Subscribe Plan</button>
+</div>
+<div class="form-box" style="text-align:center; border-color:var(--accent-primary);">
+<span class="badge-pill badge-orange" style="margin-bottom:0.5rem; display:inline-block;">Enterprise Suite</span>
+<h3 style="font-size:1.4rem; margin-bottom:0.5rem;">$49.99 / mo</h3>
+<p style="margin-bottom:1.5rem;">Complete cybersecurity, AI model executor &amp; unlimited seats.</p>
+<button class="btn-primary" style="width:100%;">Subscribe Plan</button>
+</div>
+<div class="form-box" style="text-align:center;">
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">Perpetual License</span>
+<h3 style="font-size:1.4rem; margin-bottom:0.5rem;">$149.00 One-Time</h3>
+<p style="margin-bottom:1.5rem;">Lifetime access with 3 years of free updates and verified SHA checks.</p>
+<button class="btn-secondary" style="width:100%;">Purchase License</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 11. SOFTWARE NEWS & TECHNOLOGY BLOG ================= -->
+<div class="view-content view-news">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">XE.STORE NEWS</span>
+<h2 class="section-title">Software News &amp; Technology Blog</h2>
+</div>
+</div>
+<div class="grid-2">
+<div class="collection-card">
+<img alt="Coding Terminal Tech Preview" class="collection-cover" data-alt="Close-up of clean code lines glowing softly on a dark high resolution terminal monitor with subtle crimson highlights, shallow depth of field, sleek cyber tech layout, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/bq6kpos-iP2endZ-fUtOsB?authuser=0"/>
+<div class="collection-body">
+<span class="badge-pill" style="margin-bottom:0.5rem; display:inline-block;">Release Announcement</span>
+<h3 class="collection-title">Introducing XE.STORE CodeStudio 2025 GPU Acceleration</h3>
+<p>Learn how our Rust-based code rendering engine delivers zero-latency editing across multi-monitor setups.</p>
+<div class="collection-meta">
+<span>Published 3 days ago</span>
+<label class="btn-secondary" for="tab-details" style="cursor:pointer; font-size:0.75rem;">Read Article →</label>
+</div>
+</div>
+</div>
+<div class="collection-card">
+<img alt="Cybersecurity Workstation" class="collection-cover" data-alt="Futuristic software control interface displayed on high tech workstation monitor with neon orange telemetry charts, dark metallic background, crisp minimalist design, no text or signage" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/8xXoPk9Puwi03d3ok_HOZ6?authuser=0"/>
+<div class="collection-body">
+<span class="badge-pill badge-orange" style="margin-bottom:0.5rem; display:inline-block;">Cybersecurity Audit</span>
+<h3 class="collection-title">Understanding SHA-256 Checksum Verification for Software</h3>
+<p>A comprehensive guide on validating cryptographic signatures before installing binaries on desktop environments.</p>
+<div class="collection-meta">
+<span>Published 5 days ago</span>
+<label class="btn-secondary" for="tab-verifier" style="cursor:pointer; font-size:0.75rem;">Read Article →</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 12. HELP CENTER & FAQs ================= -->
+<div class="view-content view-help">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">SUPPORT &amp; DOCUMENTATION</span>
+<h2 class="section-title">Help Center &amp; Frequently Asked Questions</h2>
+</div>
+</div>
+<div class="grid-2">
+<div>
+<div class="faq-item">
+<input checked="" class="faq-toggle" id="faq-1" type="checkbox"/>
+<label class="faq-header" for="faq-1">How does XE.STORE verify software authenticity?</label>
+<div class="faq-content">
+                Every file is automatically audited using cryptographic SHA-256 checksum validation and scanned against 70+ security engines to ensure absolute integrity.
+              </div>
+</div>
+<div class="faq-item">
+<input class="faq-toggle" id="faq-2" type="checkbox"/>
+<label class="faq-header" for="faq-2">How do I unmask and activate my software key?</label>
+<div class="faq-content">
+                Navigate to XE License Manager in your account menu, locate your license row, and click the eye icon to unmask your product key.
+              </div>
+</div>
+<div class="faq-item">
+<input class="faq-toggle" id="faq-3" type="checkbox"/>
+<label class="faq-header" for="faq-3">Can I transfer a license to a new computer?</label>
+<div class="faq-content">
+                Yes! Under the Registered Devices tab in XE License Manager, click 'Deactivate' on your old device to free up your activation slot.
+              </div>
+</div>
+</div>
+<!-- Contact Support Form -->
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:0.85rem;"><i class="fa-solid fa-headset"></i> Contact Technical Support</h3>
+<div class="form-group">
+<label class="form-label">Your Name</label>
+<input class="form-control" placeholder="Enter full name" type="text"/>
+</div>
+<div class="form-group">
+<label class="form-label">Support Category</label>
+<select class="form-control">
+<option>License Recovery</option>
+<option>Download Issue</option>
+<option>SHA Checksum Discrepancy</option>
+<option>Developer Inquiry</option>
+</select>
+</div>
+<div class="form-group">
+<label class="form-label">Message</label>
+<textarea class="form-control" placeholder="Describe your issue..." rows="3"></textarea>
+</div>
+<button class="btn-primary" style="width:100%;">Submit Inquiry</button>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 13. SOFTWARE MATRIX VIEW ================= -->
+<div class="view-content view-compare">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">SIDE-BY-SIDE MATRIX</span>
+<h2 class="section-title">Software Comparison Matrix</h2>
+</div>
+</div>
+<div class="compare-table-wrap">
+<table class="compare-table">
+<thead>
+<tr>
+<th>Feature / Specification</th>
+<th>XE.STORE CodeStudio Pro</th>
+<th>CyberShield OS Guard</th>
+<th>NeuroData AI Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Primary Category</strong></td>
+<td>Developer Tools / IDE</td>
+<td>Cybersecurity</td>
+<td>AI &amp; Data Science</td>
+</tr>
+<tr>
+<td><strong>Supported Platforms</strong></td>
+<td>Windows, macOS, Linux</td>
+<td>Windows, Linux Kernel</td>
+<td>Windows, macOS (M1/M2/M3)</td>
+</tr>
+<tr>
+<td><strong>SHA-256 Validated</strong></td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> Yes (Cryptographic)</td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> Yes (Kernel Signature)</td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> Yes (Model Hash)</td>
+</tr>
+<tr>
+<td><strong>Offline Mode Support</strong></td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> 100% Offline Compatible</td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> Real-time Local Scan</td>
+<td><i class="fa-solid fa-check" style="color:#10B981;"></i> Local Inference</td>
+</tr>
+<tr>
+<td><strong>Licensing Model</strong></td>
+<td>Commercial / Free Tier</td>
+<td>Free Trial / Annual</td>
+<td>Perpetual License ($29.99)</td>
+</tr>
+<tr>
+<td><strong>Actions</strong></td>
+<td><label class="btn-primary" for="tab-details">View Details</label></td>
+<td><label class="btn-primary" for="tab-details">View Details</label></td>
+<td><label class="btn-primary" for="tab-details">View Details</label></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- ================= 14. LIVE SHA-256 AUDITOR VIEW ================= -->
+<div class="view-content view-verifier">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">CRYPTOGRAPHIC INTEGRITY AUDITOR</span>
+<h2 class="section-title">SHA-256 Checksum Validator</h2>
+</div>
+</div>
+<div class="form-box" style="max-width:800px; margin:0 auto;">
+<h3 style="font-size:1.2rem; margin-bottom:1rem;"><i class="fa-solid fa-fingerprint" style="color:var(--accent-primary);"></i> Validate Your Software Binary</h3>
+<p style="margin-bottom:1.5rem; font-size:0.9rem;">Paste your downloaded file's calculated SHA-256 hash below to verify it matches XE.STORE's official signed binary ledger.</p>
+<div class="form-group">
+<label class="form-label">Calculated File Hash (64 Hex Characters)</label>
+<input class="form-control" placeholder="e.g. 9f8a3c4b12d5e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2" style="font-family:monospace;" type="text"/>
+</div>
+<div style="display:flex; gap:0.75rem; margin-top:1rem; flex-wrap:wrap;">
+<button class="btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Verify Hash Authenticity</button>
+<button class="btn-secondary">Clear Input</button>
+</div>
+<div style="margin-top:1.5rem; padding:1rem; background:rgba(16, 185, 129, 0.1); border:1px solid rgba(16, 185, 129, 0.3); border-radius:var(--radius-md); display:flex; align-items:center; gap:0.75rem;">
+<i class="fa-solid fa-circle-check" style="color:#10B981; font-size:1.4rem;"></i>
+<div>
+<strong style="color:#10B981;">XE.STORE Cryptographic Ledger Online</strong>
+<div style="font-size:0.8rem; color:var(--text-secondary);">15,420 binaries continuously monitored against unauthorized modifications.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= 15. ADMIN DASHBOARD VIEW ================= -->
+<div class="view-content view-admin">
+<div class="container section-spacing">
+<div class="section-header">
+<div>
+<span class="section-tag">PLATFORM GOVERNANCE</span>
+<h2 class="section-title">Admin Operations Panel</h2>
+</div>
+</div>
+<div class="metric-grid">
+<div class="metric-card"><div class="stat-lbl">Registered Users</div><div class="metric-val">184,200</div></div>
+<div class="metric-card"><div class="stat-lbl">Software Products</div><div class="metric-val">15,420</div></div>
+<div class="metric-card"><div class="stat-lbl">Total Downloads</div><div class="metric-val active">12.4M</div></div>
+<div class="metric-card"><div class="stat-lbl">Gross Marketplace GMV</div><div class="metric-val">$1.84M</div></div>
+</div>
+<div class="form-box">
+<h3 style="font-size:1.15rem; margin-bottom:0.85rem;">Pending Software Approvals Queue</h3>
+<div class="device-item">
+<div>
+<strong>QuantumDev Core v1.0.4</strong>
+<div style="font-size:0.78rem; color:var(--text-muted);">Publisher: Quantum Software • Submitted 3h ago • SHA-256 Passed</div>
+</div>
+<div style="display:flex; gap:0.4rem;">
+<button class="btn-primary" style="background:#10B981; border-color:#10B981; padding:0.35rem 0.75rem;">Approve</button>
+<button class="btn-secondary" style="color:var(--accent-primary); padding:0.35rem 0.75rem;">Reject</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- PROFESSIONAL FOOTER -->
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="brand-logo-group" style="align-items:flex-start; margin-bottom:0.85rem;">
+<img alt="XE.STORE Logo" class="footer-brand-logo" src="https://labs.google.com/pomelli_downloads/websites/a2A2Ps26UPWdq0iLMm7_vn/resources/8BdBDeGZGHa4maeZ-M347Y?authuser=0"/>
+<span class="brand-subtext" style="font-size:0.8rem; margin-top:4px;">XE.STORE</span>
+</div>
+<p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:0.85rem;">Discover. Verify. Download. Manage.&lt;br/&gt;Software discovery, trusted downloads and a developer marketplace by XE.STORE.</p>
+<div style="font-size:0.78rem; color:var(--text-muted);">Powered by XE.STORE Infrastructure</div>
+</div>
+<div>
+<h4 class="footer-col-title font-heading">EXPLORE</h4>
+<ul class="footer-links">
+<li><label class="footer-link" for="tab-explore" style="cursor:pointer;">All Software</label></li>
+<li><label class="footer-link" for="tab-features" style="cursor:pointer;">Features</label></li>
+<li><label class="footer-link" for="tab-collections" style="cursor:pointer;">Collections</label></li>
+<li><label class="footer-link" for="tab-compare" style="cursor:pointer;">Software Matrix</label></li>
+<li><label class="footer-link" for="tab-verifier" style="cursor:pointer;">SHA-256 Auditor</label></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-col-title font-heading">PLATFORM</h4>
+<ul class="footer-links">
+<li><label class="footer-link" for="tab-license" style="cursor:pointer;">XE License Manager</label></li>
+<li><label class="footer-link" for="tab-dev" style="cursor:pointer;">Developer Portal</label></li>
+<li><label class="footer-link" for="tab-downloads" style="cursor:pointer;">Download Center</label></li>
+<li><label class="footer-link" for="tab-admin" style="cursor:pointer;">Admin Portal</label></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-col-title font-heading">HELP &amp; SUPPORT</h4>
+<ul class="footer-links">
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">Help Center</label></li>
+<li><label class="footer-link" for="tab-verifier" style="cursor:pointer;">Software Security Policy</label></li>
+<li><label class="footer-link" for="tab-verifier" style="cursor:pointer;">SHA-256 Verification</label></li>
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">Report Software</label></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-col-title font-heading">LEGAL &amp; PRIVACY</h4>
+<ul class="footer-links">
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">Privacy Policy</label></li>
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">Terms &amp; Conditions</label></li>
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">License Agreement</label></li>
+<li><label class="footer-link" for="tab-help" style="cursor:pointer;">Refund Policy</label></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<div>© XE.STORE. All rights reserved.</div>
+<div>Discover • Verify • Download • Manage</div>
+</div>
+</div>
+</footer>
+<div style="text-align:right;padding:16px"><a href="https://support.google.com/legal/answer/3110420" style="color:inherit;text-decoration:none;font-size:12px" target="_blank">Report legal issue</a></div>
+
+
+
+
+
+
+
+
+
+
+<script defer src="js/modules/theme.js"></script>
+<script defer src="js/modules/accessibility.js"></script>
+<script defer src="js/modules/mobile-navigation.js"></script>
+<script defer src="js/modules/header-effects.js"></script>
+<script defer src="js/app.js"></script>
+</body></html>
 

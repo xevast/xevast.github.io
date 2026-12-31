@@ -1,0 +1,3 @@
+XE.STORE organised frontend prototype.
+CSS and independent UI behaviors are separated into modules. Shared marketplace interactions remain in js/app.js to avoid breaking the existing cross-feature state.
+Run with VS Code Live Server. Backend integrations and full browser QA are not included.
